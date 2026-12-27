@@ -1,0 +1,4 @@
+이력서 파일을 브라우저 안에서 읽는 데 쓰는 라이브러리
+pdf.js (pdfjs-dist 4.10.38), Apache-2.0, https://github.com/mozilla/pdf.js
+tesseract.js 6.0.1 / tesseract.js-core 6.0.0, Apache-2.0, https://github.com/naptha/tesseract.js
+tesseract.js-data (kor, chi_sim, eng 1.0.0), MIT, https://github.com/naptha/tessdata
